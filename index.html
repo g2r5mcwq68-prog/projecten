@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Club </title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+
+    background-color: #005a66;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;}
+    .header-container {
+  display: flex;               /* arrange elements in a row */
+  align-items: center;         /* vertically center them */
+  justify-content: space-between; /* put one on each side */
+}
+header p{
+color:  #d85518;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: larger;
+}
+.left-logo, .right-logo {
+  width: 80px;                /* adjust size */
+  height: 80px;
+  object-fit: contain;        /* make sure image scales nicely */
+
+  }
+
+  nav {
+    background-color: #01525d;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+ main{
+  
+    width: 95%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 20px;
+    box-shadow: scales#745757;
+    text-align: center;
+  }
+
+  footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  .about-section {
+
+  background-color: #f9f9f9;
+  border-left: 8px solid #0059b3;
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 5px;
+  
+}
+
+.about-section h3 {
+  width: 95%;
+  color: #0059b3;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.about-section p {
+  color: #333;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.about-section ul{
+  
+  
+  text-align: center ;
+}
+ .r-logo {
+  width: 80px;                /* adjust size */
+  height: 80px;
+  object-fit: contain;        /* make sure image scales nicely */
+ 
+  }
+   
+
+    /* Zone rectangulaire */
+    .video-box {
+      margin: 15px;
+      width: 1400px;
+      height: 400px;
+      border: 3px  #050708;
+      border-radius: 5px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      background-color: white;
+      display:flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Vidéo */
+    video {
+      width: 101%;
+      height: 100%;
+      object-fit: cover;  /* adapte la vidéo à la boîte */
+      border-radius: 10px;
+    }
+      .about-section1 {
+   background-image: url("assets/music .jpeg"); 
+   background-position: center;    
+   background-repeat: no-repeat;
+  background-color: #f9f9f9;
+  border-left: 8px solid #0059b3;
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  
+}
+    .about-section1 ,.about-section2,.about-section3,.about-section4,.about-section5 h3 {
+  width: 95%;
+  color: #0059b3;
+  margin-bottom: 5px;
+  text-align: left;
+}
+.about-section1,.about-section2,.about-section3,.about-section4,.about-section5  p {
+  color: #333;
+  line-height: 1.6;
+  text-align: left;
+}
+    .about-section2 {
+   background-image: url("assets/games.jpeg"); 
+   background-position: center;    
+   background-repeat: no-repeat;
+  background-color: #f9f9f9;
+  border-left: 8px solid #0059b3;
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  
+}
+   .about-section3 {
+   background-image: url("assets/book.png"); 
+   background-position: center;    
+   background-repeat: no-repeat;
+  background-color: #f9f9f9;
+  border-left: 8px solid #0059b3;
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  
+}
+   .about-section4 {
+   background-image: url("assets/techno.jpeg"); 
+   background-position: center;    
+   background-repeat: no-repeat;
+  background-color: #f9f9f9;
+  border-left: 8px solid #0059b3;
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  
+}
+   .about-section5 {
+   background-image: url("assets/dessin.jpeg"); 
+   background-position: center;    
+   background-repeat: no-repeat;
+  background-color: #f9f9f9;
+  border-left: 8px solid #0059b3;
+  margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  
+}
+.about-section6 {
+margin: 15px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: #333;
+  font-size: larger;
+  font-family: fantasy;
+}
+ .video-section video {
+  width: 300px;
+  height: 200px;
+  display: inline-block;  /* permet l’alignement sur une ligne */
+  margin-right: 15px;     /* petit espace entre vidéos */
+  vertical-align: middle; /* aligne verticalement */
+  object-fit: cover;
+  border-radius: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.about-section7 {
+  width: 500px;
+  height: 230px;
+  display: inline-block;  /* permet l’alignement sur une ligne */
+  margin-right: 15px;     /* petit espace entre vidéos */
+  vertical-align: middle; /* aligne verticalement */
+  object-fit: cover;
+  border-radius: 20%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+   .about-section8 {
+  width: 500px;
+  height: 230px;
+  display: inline-block;  /* permet l’alignement sur une ligne */
+  margin-right: 15px;     /* petit espace entre vidéos */
+  vertical-align: middle; /* aligne verticalement */
+  object-fit: cover;
+  border-radius: 20%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.about-sect {
+  width: 500px;
+  height: 230px;
+  display: inline-block;  /* permet l’alignement sur une ligne */
+  margin-right: 15px;     /* petit espace entre vidéos */
+  vertical-align: middle; /* aligne verticalement */
+  object-fit: cover;
+  border-radius: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.join-section {
+  background: #f9f9f9;
+  border-radius: 20px;
+  padding: 30px;
+  margin: 40px auto;
+  width: 80%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.join-section h2 {
+  color: #005a66;
+  margin-bottom: 10px;
+}
+
+.join-section p {
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.join-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.join-form label {
+  align-self: flex-start;
+  font-weight: bold;
+  color: #005a66;
+}
+
+.join-form input,
+.join-form select,
+.join-form textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  border: 2px solid #007a8c;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.join-form input:focus,
+.join-form select:focus,
+.join-form textarea:focus {
+  border-color: #00a5b5;
+  box-shadow: 0 0 6px rgba(0,165,181,0.4);
+}
+
+.join-form button {
+  background-color: #007a8c;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.join-form button:hover {
+  background-color: #00a5b5;
+  transform: scale(1.05);
+}
+nav a {
+  position: relative;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: #d85518;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+</style>
+</head>
+<body>
+  <header>
+     <div class="header-container">
+    <img src="assets/lightclublogo.jpg" alt="" class="left-logo">
+    <div class="header-text">
+    <h1>Welcome to light Club World  </h1>
+    
+    <p>Where technology, activities, innovation, and teamwork meet...</p>
+    </div>
+    
+    <img src="assets/lightclublogo.jpg" alt="" class="right-logo">
+     </div>
+    
+  </header>
+
+  <nav>
+<a onclick="goHome()">Home</a>
+    <a onclick="showContent('about')">About Us</a>
+    <a onclick="showContent('departments')">Departments</a>
+    <a onclick="showContent('activities')">Activities</a>
+    <a onclick="showContent('programs')">Programs</a>
+    <a onclick="showContent('contact')">Contact</a>
+  </nav>
+  <main id="content"><section class="video-box" >
+<div class="video-box">
+    <video src="assets/RPReplay_Final1762476385.mov" autoplay loop muted></video>
+ <h1>          Hey Light members! Explore the menu to discover everything about our club. </h1>
+ </div>
+ </section>
+    <section class="join-section">
+    <h2>Join Us</h2>
+    <p>Become a proud member of the <strong>Light Club</strong>! Fill in the form below and join our community of innovators.</p>
+
+    <form class="join-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="department">Department:</label>
+      <select id="department" name="department" required>
+        <option value="department">Select your department</option>
+        <option value="music">Music </option>
+        <option value="art">ART</option>
+        <option value="games">Games</option>
+        <option value="technology">Technology</option>
+        <option value="cultural">Cultural</option>
+      </select>
+
+      <label for="message">Why do you want to join?</label>
+      <textarea id="message" name="message" rows="4" placeholder="Tell us about your motivation..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section> <br><br><br>
+  </main>
+  
+
+  <footer>
+    © 2025 light Club - All what you need .
+  </footer>
+
+  </div>
+  <script>
+    function showContent(section) {
+      let text = "";
+      switch(section) {
+        case 'about':
+          text = `
+    <h2>About Us</h2>
+
+    <section class="about-section">
+      <h3>History</h3>
+      <p>Founded in 2018 at ENSTA, the Light Club was born from a small group of passionate students who believed that creativity and innovation could light up every corner of university life. At first, the club focused on organizing small events, workshops, and talks about technology, science, and personal development.
+
+As years passed, Light Club grew into one of ENSTA’s most dynamic student organizations. Its members launched exciting projects — from awareness campaigns and community volunteering to creative tech challenges — all guided by one mission: to inspire and empower others to shine their own light.
+
+Today, the Light Club continues to bring together students from different fields who share the same vision — spreading positivity, knowledge, and innovation throughout ENSTA and beyond</p>
+    </section>
+
+    <section class="about-section">
+       
+    <h3> community  </h3> 
+    <ul>
+      <li><h4> President : </h4> <img src="assets/rafik light.png" width=200px> </li><br>Zeghdoud Rafik <br>
+     <li> <h4>Chef of department of communucation  :</h4>  <img src="assets/rafik light2.png" width=200px> </li><br>Taleha Fady<br>
+    <li> <h4>Chef of department of technologies :</h4>  <img src="assets/rafik light3.png" width=200px> </li><br>Gueraoui Ramy<br>
+    <li> <h4>Chef of department of games :</h4>  <img src="assets/rafik light4.png" width=200px> </li><br>khoudja Fadi <br>
+     <li> <h4> Chef of department of Music :</h4>  <img src="assets/rafik light5.png" width=200px> </li><br>Belakh Chouaib <br>
+    </ul>
+   
+    </section>
+  `;
+  break;
+        case 'departments':
+          text = `<h2>Departments</h2>
+          <section class="about-section1">
+            <h3> 🎵 Music Department </h3>
+            <p>The Music Department brings rhythm and harmony to the Light Club. Whether it’s performing at campus events, composing original pieces, or organizing open-mic nights, our members use music as a universal language to connect hearts and express creativity.</p>
+            </section>
+            <section class="about-section2">
+            <h3> 🎮 Games Department </h3>
+            <p>Fun and teamwork come together here! The Games Department promotes friendship and strategy through both digital and board games. Members compete, collaborate, and organize tournaments that make university life more exciting and dynamic.</p>
+            </section>
+            <section class="about-section3">
+            <h3> 📚 Books & Literature Department</h3>
+            <p>Dedicated to readers and writers alike, this department explores the power of words. From book clubs and creative writing sessions to poetry nights, members share ideas, stories, and emotions — keeping the love of literature alive at ENSTA.</p>
+            </section>
+            <section class="about-section4">
+            <h3> 💻 Technology Department  </h3>
+            <p>Where innovation meets imagination! This department gathers tech enthusiasts who are passionate about AI, robotics, programming, and digital creativity. They organize workshops, hackathons, and projects that help members develop real-world skills and shape the future.</p>
+            </section>
+            <section class="about-section5">
+            <h3> 🎨 Drawing & Art Department  </h3>
+            <p>Creativity shines through colors and shapes. The Drawing Department is home to talented artists who express their imagination through painting, sketching, and digital art. They also design visuals and posters for club events, bringing artistic life to the Light Club’s identity.</p>
+            </section> <br><br>`;
+
+          
+          
+          break;
+        case 'activities':
+          text = `<h2>Activities</h2> 
+          <section class="about-section6">
+            <h3> “More fun, more light!” </h3>
+            </section>
+           <section class="video-section">
+  <video src="assets/RPReplay_Final1762508815.mov" alt="enjoy ur day"autoplay loop muted></video>
+  <video src="assets/RPReplay_Final1762509067.mov" autoplay loop muted></video>
+  <video src="assets/RPReplay_Final1762509228.mov" autoplay loop muted></video>
+</section><br> <br>
+<section class="about-section6">
+            <h3> “Turning ordinary days into epic memories!” </h3>
+            </section>
+      <section class="video-section">
+  <video src="assets/RPReplay_Final1762511421.mov" alt="enjoy ur day"autoplay loop muted></video>
+  <video src="assets/RPReplay_Final1762511465.mov" autoplay loop muted></video>
+  <video src="assets/RPReplay_Final1762509471.mov" autoplay loop muted></video>
+</section> <br><br><br><br>`;
+          break;
+          case'programs':
+          text=`<h2>Programs</h2>
+           <section class="about-section7">
+            <h3> 🎨 Formation Dessin – “Colors & Creativity” </h3>
+            <h4>📅 13 November 2025 </h4>
+<p>🖌️ Content: Learn the basics of character design, light and shadow techniques, and digital sketching using tablets. The session will end with a mini art challenge where participants create a “Light Club” inspired artwork.</p>
+            </section>
+             <section class="about-section7">
+            <h3> 🎵 Workshop Musique – “Feel the Beat” </h3>
+            <h4>📅 20 November 2025</h4>
+<p>🎧 Content: Discover rhythm coordination, vocal techniques, and basic sound mixing. The workshop will also include a jam session where everyone can perform freely — beginners welcome!</p>
+</section><br>
+                      <section class="about-section7">
+            <h3>💻 Formation Technologie – “AI for Beginners”  </h3>
+            <h4>📅 27 November 2025</h4>
+<p>🤖 Content: Introduction to Artificial Intelligence — what it is, how it works, and where to start. Participants will build a small image recognition project using simple tools.</p>
+</section>         
+             <section class="about-section7">
+            <h3> 🎮 Gaming Tournament – “Light Battle Night” </h3>
+            <h4>📅 4 December 2025</h4>
+<p>🎮 Content: A fun night of team competitions with popular games (FIFA, Valorant, Chess, and UNO). Prizes for winners and surprises for the most creative teams!</p>
+</section><br>
+             <section class="about-section7">
+            <h3> 📚 Atelier Littérature – “The Power of Words” </h3>
+            <h4>📅 10 December 2025</h4>
+<p>✍️ Content: Creative writing session exploring storytelling, poetry, and spoken word. Members will write short texts inspired by the theme “Light in the Dark”.</p>
+</section>
+             <section class="about-section7">
+            <h3> 🎉 Activities Department – “Light Up ENSTA!” </h3>
+            <h4>📅 15 December 2025</h4>
+<p>🌟 Content: A campus-wide event bringing together all departments — music, art, tech, and games — for one big celebration of creativity, friendship, and energy!</p>
+</section><br><br><br><br><br><br>`;
+            
+            break;
+            
+        case 'contact':
+          text = `<h2>💬 Contact Us — Light Club</h2> 
+          <h3>✨ We’d love to hear from you! <br>
+Whether you want to join our community, collaborate, or just know more about what we do <br>— we’re always open to new ideas and bright minds!</h3>
+          <section class="about-section8">
+            <video src="assets/RPReplay_Final1762514264.mov" autoplay loop muted></video>
+            
+            </section>
+            <section class=about-sect> 
+              <h3>📞 Contact Information</h3>
+
+<h3>📍 Location: ENSTA, Algiers, Algeria<br>
+📧 Email: lightclub.ensta@gmail.com<br>
+📱 Instagram: @lightclub_enst<br>
+💬 Facebook: Light Club ENSTA<br>
+🌐 Website: www.lightclub-ensta.com<br>
+ </h3>`;
+            break;} 
+            document.getElementById("content").innerHTML = text;
+      
+    }
+// Animation au survol et au clic du menu
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link => {
+  // survol
+  link.addEventListener("mouseenter", () => {
+    link.style.transition = "all 0.3s ease";
+    link.style.transform = "scale(1.2)";
+    link.style.color = "#d85518"; // couleur principale
+    link.style.textShadow = "0 0 8px #d85518";
+  });
+
+  // sortie du survol
+  link.addEventListener("mouseleave", () => {
+    link.style.transform = "scale(1)";
+    link.style.color = "white";
+    link.style.textShadow = "none";
+  });
+
+  // clic (effet rebond)
+  link.addEventListener("click", () => {
+    link.style.transition = "transform 0.2s";
+    link.style.transform = "scale(1.3)";
+    setTimeout(() => {
+      link.style.transform = "scale(1)";
+    }, 200);
+  });
+});
+function goHome() {
+  // Reloads the original main content (the one in your HTML)
+  location.reload();
+}
+
+  </script>
+</body>
+</html>
